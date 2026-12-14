@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 links = "tauri-plugin-system-theme"
 description = "Tauri plugin to apply the app's colour scheme at the system level"
-license = "AGPL-3.0"
+license = "MIT"
 
 [dependencies]
 tauri = "2.9"

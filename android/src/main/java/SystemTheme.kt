@@ -74,9 +74,10 @@ object SystemTheme {
     }
 
     /**
-     * Re-apply the stored scheme at activity creation. On API 31+ the system
-     * persists it and has already drawn the starting window with it before the
-     * process started, so there is nothing left to do.
+     * Re-apply the stored scheme before `Application.onCreate`, from
+     * [SystemThemeInitializer]. On API 31+ the system persists it and has
+     * already drawn the starting window with it before the process started, so
+     * there is nothing left to do.
      */
     fun applyPersisted(context: Context) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) return
